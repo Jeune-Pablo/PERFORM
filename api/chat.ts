@@ -1,4 +1,3 @@
-import type { VercelRequest, VercelResponse } from '@vercel/node';
 import { SYSTEM_PROMPT } from './systemPrompt';
 
 export const config = { runtime: 'edge' };
